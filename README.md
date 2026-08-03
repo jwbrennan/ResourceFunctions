@@ -1,6 +1,6 @@
 # ResourceFunctions
 
-Functions I have submItted to the Wolfram Function Repository.
+Functions I have submitted to the Wolfram Function Repository.
 
 - [ScrabbleScore](https://resources.wolframcloud.com/FunctionRepository/resources/ScrabbleScore/)
 - [BestPokerHand](https://resources.wolframcloud.com/FunctionRepository/resources/BestPokerHand/)
