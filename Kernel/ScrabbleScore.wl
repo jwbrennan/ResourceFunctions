@@ -1,8 +1,5 @@
-﻿BeginPackage["ResourceFunctions`ScrabbleScore`"];
-allTileData;
-ScrabbleScore;
+PackageExported[ScrabbleScore]
 
-Begin["`Private`"]
 allTileData =
 <|
 	"English" -> <|
@@ -1307,6 +1304,3 @@ Module[
 		]
 	]
 ];
-End[]
-
-EndPackage[]

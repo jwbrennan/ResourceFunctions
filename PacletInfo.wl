@@ -1,8 +1,8 @@
 PacletObject[
     <|
         "Name" -> "ResourceFunctions",
-        "Version" -> "0.1",
-        "WolframVersion" -> "14.0+",
+        "Version" -> "0.2",
+        "WolframVersion" -> "15.0+",
         "Creator" -> "Joseph Brennan",
         "Extensions" -> 
         {

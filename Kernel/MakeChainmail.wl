@@ -1,20 +1,5 @@
-BeginPackage["ResourceFunctions`MakeChainmail`"];
-europeanGrid;
-europeanConnectors;
-european4In1Chainmail;
-squareGrid;
-squareConnectors;
-square4In1Chainmail;
-japaneseGrid;
-japaneseConnectors;
-japaneseDiagonals1;
-japaneseDiagonals2;
-japanese6In1Chainmail;
-singleOctahedron;
-octahedralGrid;
-octahedralChainmail;
-MakeChainmail;
-Begin["`Private`"]
+PackageExported[MakeChainmail]
+
 Clear[
 	europeanGrid, europeanConnectors, european4In1Chainmail, 
 	squareGrid, squareConnectors, square4In1Chainmail,
@@ -238,6 +223,3 @@ Which[
 	type === "Octahedral",
 	octahedralChainmail[pos, rows, cols, ds, opts]
 ];
-
-End[]
-EndPackage[]

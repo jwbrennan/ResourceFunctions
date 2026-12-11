@@ -1,6 +1,5 @@
-BeginPackage["ResourceFunctions`GooglePolylineDecode`"];
-GooglePolylineDecode;
-Begin["`Private`"]
+PackageExported[GooglePolylineDecode]
+
 Clear[GooglePolylineDecode];
 GooglePolylineDecode[polyline_String] :=
 Module[
@@ -51,6 +50,3 @@ Module[
 	]
 ];
 GooglePolylineDecode::invalid = "The argument `1` is an incomplete polyline string.";
-
-End[]
-EndPackage[]

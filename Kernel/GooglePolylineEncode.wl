@@ -1,10 +1,7 @@
 (* ::Package:: *)
 
-BeginPackage["ResourceFunctions`GooglePolylineEncode`"];
-EncodeCoordinate;
-EncodePosition;
-GooglePolylineEncode;
-Begin["`Private`"]
+PackageExported[GooglePolylineEncode]
+
 Clear[EncodeCoordinate, EncodePosition, GooglePolylineEncode];
 EncodeCoordinate::usage = "Encode a single coordinate as a string in the Google polyline format";
 EncodePosition::usage = "Encode a latitude-longitude pair as a string in the Google polyline format";
@@ -74,6 +71,3 @@ Module[
 		]
 	]
 ];
-
-End[]
-EndPackage[]

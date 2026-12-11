@@ -1,9 +1,5 @@
-BeginPackage["ResourceFunctions`ParticleDecayChain`"];
-ComputeParticleDecayChainStructure;
-HypergraphConstituents;
-hypergraphPlotOptions;
-ParticleDecayChain;
-Begin["`Private`"]
+PackageExported[ParticleDecayChain]
+
 Clear[ComputeParticleDecayChainStructure, HypergraphConstituents, hypergraphPlotOptions, ParticleDecayChain];
 (* Generate data structure of particle decays in the form of nested associations. *)
 Options[ComputeParticleDecayChainStructure] = {"DecaySteps" -> 2, "MinimumBranchingRatio" -> 0., "MaximumDecayModes" -> All};
@@ -145,6 +141,3 @@ Module[
 ParticleDecayChain[particle_, opts : OptionsPattern[]] := Message[ParticleDecayChain::invalid, particle];
 (* Define the error message. *)
 ParticleDecayChain::invalid = "The input `1` is not a valid particle Entity.";
-
-End[]
-EndPackage[]

@@ -1,24 +1,5 @@
-BeginPackage["ResourceFunctions`BestPokerHand`"];
-$Suits;
-$Ranks;
-$Cards;
-$HoleCardCombinations;
-CardRankToIndex;
-ValidHandQ;
-OnePairQ;
-TwoPairQ;
-ThreeOfAKindQ;
-StraightQ;
-FlushQ;
-FullHouseQ;
-QuadsQ;
-StraightFlushQ;
-HandRank;
-TieBreaker;
-HandStrength;
-ShowCardGraphicHelp;
-BestPokerHand;
-Begin["`Private`"]
+PackageExported[BestPokerHand]
+
 Clear[
 	$Suits,$Ranks,$Cards,$HoleCardCombinations,CardRankToIndex,ValidHandQ,OnePairQ,TwoPairQ,ThreeOfAKindQ,StraightQ,FlushQ,FullHouseQ,QuadsQ,
 	StraightFlushQ,HandRank,TieBreaker,HandStrength,ShowCardGraphicHelp,BestPokerHand
@@ -421,6 +402,3 @@ BestPokerHand[cards_List /; Length[cards] > 5, n_ : 1, opts : OptionsPattern[]] 
 BestPokerHand::len = "The argument `1` must contain 5 or fewer elements.";
 BestPokerHand[cards_List /; ! ValidHandQ[cards], n_ : 1, opts : OptionsPattern[]] := Message[BestPokerHand::invalid, cards];
 BestPokerHand::invalid = "The argument `1` is not a valid list of community cards.";
-
-End[]
-EndPackage[]
